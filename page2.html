@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Step 1: Account</th>
+                <th class="second">Step 2: Personal Details</th>
+                <th>Step 3: Your Review</th>
+            </tr>
+        </thead>
+    </table>
+    <form>
+        <fieldset>
+            <legend>
+                Personal Details
+            </legend>
+            <div class="input-group">
+                <label for="first-name">
+                    First Name:
+                </label>
+                <input type="text" name="first-name" id="first-name" placeholder="Enter First name" required>
+            </div>
+
+             <div class="input-group">
+                <label for="last-name">
+                    Last Name:
+                </label>
+                <input type="text" name="last-name" id="last-name" placeholder="Enter Last Name" required>
+            </div>
+
+             <div class="cnic-container">
+                <label for="cnic" class="cnic">
+                    CNIC:
+                </label>
+                <br>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <span class="separator">-</span>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+                <span class="separator">-</span>
+                <input class="cnic-box" type="text" name="cnic" id="cnic" maxlength="1" required>
+            </div>
+
+            <div class="input-group">
+                <label for="social-links">
+                    Social Links:
+                </label>
+                <input type="text" name="social-links" id="social-links" placeholder="Enter Facebook/Linkedin profile links" required>
+            </div>
+            <div class="btn-container">
+                <a href="page1.html" class="btn-back">&larr; Back</a>
+               
+                <a href="page3.html" class="btn-next">Next &rarr;</a>
+            </div>
+
+        </fieldset>
+    </form>
+</body>
+</html>

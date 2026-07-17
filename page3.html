@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th id="first">Step 1: Account</th>
+                <th id="second">Step 2: Personal Details</th>
+                <th id="third">Step 3: Your Review</th>
+            </tr>
+        </thead>
+    </table>
+    <form>
+        <fieldset>
+            <legend>
+               Your Review
+            </legend>
+            <div class="form-group">
+                <label for="hear-about">How did you hear about us?</label>
+                    <select  id="hear-about" required>
+                        <option disabled selected hidden>Select your option</option>
+                        <option>Social</option>
+                        <option>Friends</option>
+                        <option>Advertisement</option>
+                    </select>
+                </div>
+            <div class="form-group">
+                <label>Would you visit again?</label>
+                <div class="radio-group">
+                    <input type="radio" name="visit-again" value="yes" id="yes">
+                    <label for="yes">Yes</label>
+                    <input type="radio" name="visit-again" value="no" id="no">
+                    <label for="no">No</label>
+                    <input type="radio" name="visit-again" value="may be" id="may be">
+                    <label for="may be">May be</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="comments">Comments:</label>
+                <textarea id="comments">Enter your comments here....</textarea>
+            </div>
+            <div class="form-group">
+                <label for="documents">Documents:</label>
+                <input type="file" id="documents" class="file-input">
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="subscribe" checked>
+                <label for="subscribe">Sign me up for email updates
+
+                </label>
+            </div>
+            <div class="btn-container">
+                <a href="page2.html" class="btn-back">&larr; Back</a>
+               
+                <a href="" class="btn-next">Submit</a>
+            </div>
+
+        </fieldset>
+    </form>
+</body>
+</html>
